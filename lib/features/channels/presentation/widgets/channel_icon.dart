@@ -160,6 +160,8 @@ class ChannelIcon extends StatelessWidget {
         return PhosphorIconsFill.folder;
       case ChannelType.guildLink:
         return PhosphorIconsRegular.link;
+      case ChannelType.guildCalendar:
+        return PhosphorIconsRegular.calendarBlank;
       case ChannelType.dm:
       case ChannelType.groupDm:
       case ChannelType.dmPersonalNotes:

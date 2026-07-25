@@ -7,6 +7,7 @@ enum ChannelType {
   guildVoice(2),
   groupDm(3),
   guildCategory(4),
+  guildCalendar(5),
   guildLink(998),
   dmPersonalNotes(999);
 
@@ -256,6 +257,8 @@ int _compareChannelForDisplay(Channel a, Channel b) {
 
 int _channelDisplayBucket(Channel channel) {
   switch (channel.type) {
+    case ChannelType.guildCalendar:
+      return -1;
     case ChannelType.guildVoice:
       return 1;
     case ChannelType.guildText:
